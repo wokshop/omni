@@ -571,8 +571,8 @@ importers:
         specifier: 0.1.0-beta.13
         version: 0.1.0-beta.13
       '@ui-sdk/react':
-        specifier: 0.1.0-beta.13
-        version: 0.1.0-beta.13(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.1.0-beta.20
+        version: 0.1.0-beta.20(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       central-icons-filled:
         specifier: npm:@central-icons-react/round-filled-radius-3-stroke-1.5@1.2.39
         version: '@central-icons-react/round-filled-radius-3-stroke-1.5@1.2.39(react@19.3.1)'
@@ -5014,11 +5014,11 @@ packages:
   '@ui-sdk/core@0.1.0-beta.13':
     resolution: {integrity: sha512-URjk9hqdc/cZKDtw6Gb9NqjY48U8l0EgoP4d5ghlooa3av+GrR0iSmsav133UU4oelcuKIO1ZPJ4j7gIPMr1Vg==}
 
-  '@ui-sdk/react@0.1.0-beta.13':
-    resolution: {integrity: sha512-Gz85tAcPJHwnv90WMIAtED3fDamqVD3F3FF3uKsA/TsL+KbaeHSgX1gGdIpNcnzkmDO8YZk9aZBKgCFgpaCcHA==}
+  '@ui-sdk/react@0.1.0-beta.20':
+    resolution: {integrity: sha512-5Wko7qSDgKwbg40ynHDCt1VgYo1nZlmHOj+VSJruTOyJqRnvJ3sHUV21Bz6epsgAh0BapCGjpIoc3qdQviJ4ig==}
     peerDependencies:
       '@types/react': '>=19.2.10'
-      '@ui-sdk/core': ^0.1.0-beta.13
+      '@ui-sdk/core': ^0.1.0-beta.20
       react: '>=19'
       react-dom: '>=19'
     peerDependenciesMeta:
@@ -12710,7 +12710,7 @@ snapshots:
 
   '@ui-sdk/core@0.1.0-beta.13': {}
 
-  '@ui-sdk/react@0.1.0-beta.13(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@ui-sdk/react@0.1.0-beta.20(@types/react@19.3.0)(@ui-sdk/core@0.1.0-beta.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@ui-sdk/core': 0.1.0-beta.13
       react: 19.3.1
